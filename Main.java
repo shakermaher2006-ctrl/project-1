@@ -165,6 +165,7 @@ public class Main {
             String text = readLine(message);
             if (text.isEmpty()) return oldValue;
             if (isValidText(text)) return text;
+            
             System.out.println("Text cannot contain | ; :");
         }
     }
