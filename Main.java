@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+added.
 /** The console menu. */
 public class Main {
     private static final Scanner input = new Scanner(System.in);
