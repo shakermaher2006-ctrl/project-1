@@ -1,0 +1,11 @@
+# Compiled files
+out/
+*.class
+
+# Local student data
+data/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
